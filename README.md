@@ -68,6 +68,7 @@ Review extension permissions before installing third-party browser tools.
 - [Roblox Resources](https://github.com/Roblox/resources) - Official sample experiences, templates, and reusable packages.
 - [Roblox Creator Documentation](https://github.com/Roblox/creator-docs) - Source repository for the official creator documentation.
 - [Roblox Client Tracker](https://github.com/MaximumADHD/Roblox-Client-Tracker) - Tracks changes to Roblox client releases and related metadata.
+- [robux-tax-and-devex-math](https://www.npmjs.com/package/robux-tax-and-devex-math) - MIT-licensed zero-drift integer math library and CLI (npm & [PyPI](https://pypi.org/project/robux-tax-and-devex-math/)) for 30% Marketplace fees, +25% web Gift Card bonus tiers, and 2027 DevEx rates (`$0.0038` / `$0.0054`), with an [interactive browser calculator](https://bloxpayout.com/tools/robux-calculator).
 
 ## Community
 
